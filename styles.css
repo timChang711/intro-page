@@ -23,7 +23,7 @@ body {
   color: var(--text);
 }
 
-h1, h2, h3, p, dl, ul { margin: 0; }
+h1, h2, h3, h4, p, dl, ul { margin: 0; }
 a { color: var(--blue); text-underline-offset: .2em; }
 a:hover { color: var(--blue-hover); }
 :focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
@@ -223,7 +223,7 @@ h2 {
   letter-spacing: -.02em;
 }
 
-h3 { font-size: 1.05rem; line-height: 1.32; }
+h3, h4 { font-size: 1.05rem; line-height: 1.32; }
 
 .projects, .credential-grid {
   display: grid;
@@ -256,6 +256,14 @@ h3 { font-size: 1.05rem; line-height: 1.32; }
 
 .project__links { margin-top: auto; padding-top: .4rem; }
 
+.credential-group {
+  margin-bottom: .6rem;
+  scroll-margin-block-start: 1rem;
+}
+
+.credential-grid + .credential-group { margin-top: 1.25rem; }
+.award-note { margin-bottom: .75rem; }
+
 .credential-grid {
   padding: 0;
   list-style: none;
@@ -276,7 +284,7 @@ h3 { font-size: 1.05rem; line-height: 1.32; }
   color: var(--text);
 }
 
-.credential:hover h3 { color: var(--blue-hover); text-decoration: underline; }
+.credential:hover h4 { color: var(--blue-hover); text-decoration: underline; }
 
 .credential__preview {
   display: grid;
@@ -298,6 +306,7 @@ h3 { font-size: 1.05rem; line-height: 1.32; }
 .credential__details { padding: .8rem .9rem; }
 .credential__details p:not(.date) { font-size: .9375rem; }
 .credential__details p, .credential-text .date { margin-top: .2rem; }
+.credential__action { color: var(--blue); font-weight: 600; }
 
 .credential-text {
   display: flex;
