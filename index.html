@@ -12,7 +12,7 @@
   <meta property="og:title" content="Tim Chang | Semiconductor Test Engineer">
   <meta property="og:description" content="Wafer sort, final test, and automation. Explore STDF Insight and my Advantest V93000 rollout work.">
   <meta property="og:url" content="https://timchang711.github.io/intro-page/">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -69,23 +69,6 @@
               <p class="project__domain">Test Data Analysis</p>
               <h3 id="stdf-title">STDF Insight</h3>
               <p>I built a browser-based tool to investigate yield, bin Pareto, and site variation in STDF V4 files. The tool parses files locally.</p>
-              <details class="project__example">
-                <summary>Walk through a synthetic run</summary>
-                <div class="project__example-body">
-                  <table>
-                    <caption>Recorded part results</caption>
-                    <thead>
-                      <tr><th scope="col">Site</th><th scope="col">Pass</th><th scope="col">Total</th></tr>
-                    </thead>
-                    <tbody>
-                      <tr><th scope="row">0</th><td>6</td><td>6</td></tr>
-                      <tr><th scope="row">1</th><td>4</td><td>6</td></tr>
-                    </tbody>
-                  </table>
-                  <p><strong>Run yield is 83.3% (10 of 12 records).</strong> Both failures came from site 1. In Test explorer, compare measurements by site to see which tests account for the difference.</p>
-                  <p>One result lacks wafer coordinates and stays out of the map. Two results share a die coordinate. The map shows the last result and exposes both in the die inspector. Run yield counts both as recorded.</p>
-                </div>
-              </details>
               <div class="project__links">
                 <a class="button button--outline" href="https://stdfinsight.com/">Open STDF Insight</a>
                 <a class="text-link" href="https://github.com/timChang711/stdf-insight/blob/main/docs/STDF_SUPPORT.md">See calculation rules</a>
