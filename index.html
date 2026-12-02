@@ -12,7 +12,7 @@
   <meta property="og:title" content="Tim Chang | Semiconductor Test Engineer">
   <meta property="og:description" content="Wafer sort, final test, and automation. Explore STDF Insight and my Advantest V93000 rollout work.">
   <meta property="og:url" content="https://timchang711.github.io/intro-page/">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -45,7 +45,7 @@
             <a class="button button--outline" href="#contact">Get in touch</a>
           </div>
         </div>
-        <p class="lede">I bring up wafer-sort and final-test systems, debug test hardware and software, and build tools for test data analysis and automation.</p>
+        <p class="lede">I bring up wafer-sort and final-test systems, automate test program deployment, and build tools to investigate yield and site variation.</p>
       </div>
     </section>
 
@@ -54,24 +54,50 @@
         <section class="card section" id="projects" aria-labelledby="work-title">
           <h2 id="work-title">Recent work</h2>
           <div class="projects">
-            <article class="project" aria-labelledby="stdf-title">
+            <article class="project" id="v93000-deployment" aria-labelledby="v93000-title">
+              <p class="project__domain">ATE &amp; Wafer Sort</p>
+              <h3 id="v93000-title">Advantest V93000 wafer-sort rollout</h3>
+              <p>The first test program would not start until its missing configuration files were restored.</p>
+              <p>As we prepared additional stations, I built a workflow that uses the MES lot record to select the SmarTest 8 program and check the active prober recipe. A recipe mismatch blocks the launch in production mode.</p>
+              <p class="project__outcome"><strong>The first test cell completed GR&amp;R qualification and pilot wafer runs across three wafer-sort stages.</strong></p>
+              <div class="project__links">
+                <a class="button button--outline" href="#v93000-certificates">View 93K certificates</a>
+              </div>
+            </article>
+
+            <article class="project" id="stdf-demo" aria-labelledby="stdf-title">
               <p class="project__domain">Test Data Analysis</p>
               <h3 id="stdf-title">STDF Insight</h3>
-              <p>I built STDF Insight to help test engineers review yield, bin Pareto, site variation, and wafer maps from STDF V4 files. It parses files locally in the browser and lets engineers compare test runs side by side.</p>
+              <p>I built a browser-based tool to investigate yield, bin Pareto, and site variation in STDF V4 files. The tool parses files locally.</p>
+              <details class="project__example">
+                <summary>Walk through a synthetic run</summary>
+                <div class="project__example-body">
+                  <table>
+                    <caption>Recorded part results</caption>
+                    <thead>
+                      <tr><th scope="col">Site</th><th scope="col">Pass</th><th scope="col">Total</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><th scope="row">0</th><td>6</td><td>6</td></tr>
+                      <tr><th scope="row">1</th><td>4</td><td>6</td></tr>
+                    </tbody>
+                  </table>
+                  <p><strong>Run yield is 83.3% (10 of 12 records).</strong> Both failures came from site 1. In Test explorer, compare measurements by site to see which tests account for the difference.</p>
+                  <p>One result lacks wafer coordinates and stays out of the map. Two results share a die coordinate. The map shows the last result and exposes both in the die inspector. Run yield counts both as recorded.</p>
+                </div>
+              </details>
               <div class="project__links">
                 <a class="button button--outline" href="https://stdfinsight.com/">Open STDF Insight</a>
+                <a class="text-link" href="https://github.com/timChang711/stdf-insight/blob/main/docs/STDF_SUPPORT.md">See calculation rules</a>
                 <a class="text-link" href="https://github.com/timChang711/stdf-insight">Project on GitHub</a>
               </div>
             </article>
 
-            <article class="project" aria-labelledby="v93000-title">
-              <p class="project__domain">ATE &amp; Wafer Sort</p>
-              <h3 id="v93000-title">Advantest V93000 Rollout</h3>
-              <p>I supported wafer-sort capacity expansion through SmarTest 8 setup, tester–prober integration, gauge repeatability and reproducibility (GR&amp;R) studies, and pilot runs.</p>
-              <p>I also worked on automating test program deployment and pre-run checks so engineers could repeat the same setup across stations.</p>
-              <div class="project__links">
-                <a class="button button--outline" href="#v93000-certificates">View 93K certificates</a>
-              </div>
+            <article class="project project--wide" id="interface-board-debug" aria-labelledby="board-debug-title">
+              <p class="project__domain">Test Hardware Debug</p>
+              <h3 id="board-debug-title">Tracing leakage failures to interface boards</h3>
+              <p>I traced a supply-current leakage test issue to the interface boards. Addressing the board problem reduced test yield loss. I also helped build troubleshooting capability with in-house teams and local suppliers, reducing test board costs.</p>
+              <a class="text-link" href="#sensing-excellence-award">Sensing Excellence award</a>
             </article>
           </div>
         </section>
@@ -109,7 +135,7 @@
           <p class="date award-note">Public copies with selected internal details redacted.</p>
           <ul class="credential-grid" aria-labelledby="tdk-awards">
             <li>
-              <a class="credential" href="assets/certifications/tdk-sensing-excellence.jpg" aria-label="View full-page Sensing Excellence award">
+              <a class="credential" id="sensing-excellence-award" href="assets/certifications/tdk-sensing-excellence.jpg" aria-label="View full-page Sensing Excellence award">
                 <div class="credential__preview">
                   <img src="assets/certifications/tdk-sensing-excellence.jpg" width="1440" height="810" alt="" loading="lazy" decoding="async">
                 </div>
@@ -154,7 +180,7 @@
                 <p class="date"><time datetime="2021-07">Jul 2021</time> – Present</p>
               </div>
               <ul>
-                <li>Supported V93000 wafer-sort test cell bring-up, qualification, and deployment automation.</li>
+                <li>Set up SmarTest 8 environments and supported tester–prober integration during V93000 wafer-sort capacity expansion.</li>
                 <li>Handled final-test NPI and new equipment introduction for the IIM-4623X industrial module.</li>
                 <li>Debugged test software and hardware with US headquarters and suppliers, including schematic analysis and board-level repair.</li>
                 <li>Used motion sensor data to fine-tune motor parameters and support calibration.</li>

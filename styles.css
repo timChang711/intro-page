@@ -242,6 +242,45 @@ h3, h4 { font-size: 1.05rem; line-height: 1.32; }
   background: linear-gradient(180deg, #f5f9fd, #fff 8rem);
 }
 
+.project { scroll-margin-block-start: 1rem; }
+.project--wide { grid-column: 1 / -1; }
+
+.project__example {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  background: var(--surface);
+}
+
+.project__example summary {
+  padding: .6rem .7rem;
+  color: var(--blue);
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.project__example-body {
+  display: grid;
+  gap: .65rem;
+  padding: 0 .7rem .7rem;
+  color: var(--muted);
+  font-size: .9375rem;
+}
+
+.project__example table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.project__example caption { padding-block: .1rem .35rem; text-align: left; font-weight: 600; }
+.project__example th, .project__example td { padding: .25rem .35rem; border-bottom: 1px solid var(--border); }
+
+.project__outcome {
+  padding-inline-start: .75rem;
+  border-inline-start: 3px solid var(--blue);
+}
+
 .project h3 { font-size: 1.13rem; }
 
 .project__domain {
@@ -271,6 +310,7 @@ h3, h4 { font-size: 1.05rem; line-height: 1.32; }
 
 .credential {
   display: block;
+  scroll-margin-block-start: 1rem;
   height: 100%;
   overflow: hidden;
   border: 1px solid var(--border);
