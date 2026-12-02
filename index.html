@@ -1,159 +1,125 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tim Chang — Senior Test Engineer</title>
-  <meta name="description" content="Tim Chang — Senior Test Engineer @ TDK InvenSense. Semiconductor final test, NPI bring-up, test SW/HW debugging, and automation." />
-  <meta name="color-scheme" content="dark" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c141c">
+  <title>Tim Chang | Semiconductor Test Engineer</title>
+  <meta name="description" content="Tim Chang, Senior Test Engineer at TDK InvenSense. Recent work includes STDF Insight and Advantest V93000 wafer-sort test cell bring-up.">
+  <link rel="canonical" href="https://timchang711.github.io/intro-page/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tim Chang | Semiconductor Test Engineer">
+  <meta property="og:description" content="Wafer sort, final test, and automation. Explore STDF Insight and my Advantest V93000 rollout work.">
+  <meta property="og:url" content="https://timchang711.github.io/intro-page/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="topbar">
+  <header class="topbar" id="top">
     <div class="container topbar__inner">
-      <a class="brand" href="#top" aria-label="Go to top">
-        <span class="dot"></span>
-        <span>Tim Chang</span>
-      </a>
-      <nav class="nav" aria-label="Primary">
-        <a href="#about">About</a>
+      <a class="brand" href="#top">Tim Chang</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#projects">Recent work</a>
         <a href="#experience">Experience</a>
-        <a href="#projects">Highlights</a>
         <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero" id="top">
+  <main id="main" tabindex="-1">
+    <section class="hero" id="about" aria-labelledby="intro-title">
       <div class="container hero__inner">
-        <div class="hero__left">
-          <p class="tag">Self-introduction / Resume</p>
-          <h1>Tim Chang</h1>
-          <p class="subtitle">Senior Test Engineer @ TDK InvenSense · Semiconductor Final Test / NPI · Test SW/HW Debug · Automation</p>
-
-          <p class="lede">
-            Hands-on engineer focused on bringing products to mass production with stable test coverage, faster debug loops,
-            and repeatable workflows.
-          </p>
-
-          <div class="cta">
-            <a class="btn" href="#contact">Contact</a>
-            <a class="btn btn--ghost" href="https://www.linkedin.com/in/tim-chang-56bb1992/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a class="btn btn--ghost" href="https://github.com/timChang711" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="btn btn--ghost" href="https://leetcode.com/s9927220/" target="_blank" rel="noreferrer">LeetCode</a>
-          </div>
-
-          <div class="chips">
-            <span class="chip">Taiwan</span>
-            <span class="chip">On-site</span>
-            <span class="chip">Open to work: Senior Test Engineer</span>
+        <div>
+          <p class="eyebrow">Semiconductor Test Engineering</p>
+          <h1 id="intro-title">Tim Chang</h1>
+          <p class="role">Senior Test Engineer at TDK InvenSense</p>
+          <p class="lede">I bring up wafer-sort and final-test systems, debug test hardware and software, and build tools for test data analysis and automation.</p>
+          <div class="actions">
+            <a class="button" href="#projects">Explore recent work</a>
+            <a class="button button--outline" href="#contact">Get in touch</a>
           </div>
         </div>
-
-        <aside class="hero__right" aria-label="Quick profile">
-          <div class="panel">
-            <h2>Quick profile</h2>
-            <dl class="kv">
-              <div>
-                <dt>Current</dt>
-                <dd>Senior Test Engineer, TDK InvenSense</dd>
-              </div>
-              <div>
-                <dt>Focus</dt>
-                <dd>NPI final test, equipment bring-up, SW/HW debug</dd>
-              </div>
-              <div>
-                <dt>Core tools</dt>
-                <dd>C#, SmarTest8 (V93K), schematic/board debug</dd>
-              </div>
-              <div>
-                <dt>Strength</dt>
-                <dd>Cross-site collaboration & structured problem solving</dd>
-              </div>
-            </dl>
-            <p class="small muted">This page is derived from public LinkedIn information and can be customized anytime.</p>
-          </div>
-        </aside>
+        <figure class="wafer-figure">
+          <div class="wafer" aria-hidden="true"></div>
+          <figcaption>Illustrative wafer map</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section class="section section--work" id="projects" aria-labelledby="work-title">
       <div class="container">
-        <h2>About</h2>
-        <div class="prose">
-          <p>
-            I’m a Senior Test Engineer with experience in semiconductor final test, NPI bring-up, and test SW/HW debugging.
-            I enjoy turning high-variance engineering problems into repeatable, measurable workflows—then automating them to
-            improve stability and throughput.
-          </p>
-          <p>
-            I work closely with cross-functional teams (including US HQ) to deliver project milestones, validate new equipment,
-            and drive debug to closure.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section__head">
-          <h2>Experience</h2>
-          <p class="muted">Selected highlights from recent roles.</p>
-        </div>
-
-        <div class="timeline">
-          <article class="item">
-            <div class="item__meta">
-              <div class="item__when">Jul 2021 — Present</div>
-              <div class="item__where">TDK InvenSense</div>
+        <h2 id="work-title">Recent work</h2>
+        <div class="projects">
+          <article class="project project--data" aria-labelledby="stdf-title">
+            <p class="project__domain">Test Data Analysis</p>
+            <h3 id="stdf-title">STDF Insight</h3>
+            <p>I built STDF Insight to help test engineers review yield, bin Pareto, site variation, and wafer maps from STDF V4 files. It parses files locally in the browser and lets engineers compare test runs side by side.</p>
+            <div class="project__links">
+              <a class="button" href="https://stdfinsight.com/">Open STDF Insight</a>
+              <a class="text-link" href="https://github.com/timChang711/stdf-insight">Project on GitHub</a>
             </div>
-            <div class="item__body">
+          </article>
+
+          <article class="project project--ate" aria-labelledby="v93000-title">
+            <p class="project__domain">ATE &amp; Wafer Sort</p>
+            <h3 id="v93000-title">Advantest V93000 Rollout</h3>
+            <p>I supported wafer-sort capacity expansion through SmarTest 8 setup, tester–prober integration, gauge repeatability and reproducibility (GR&amp;R) studies, and pilot runs.</p>
+            <p>I also worked on automating test program deployment and pre-run checks so engineers could repeat the same setup across stations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <h2 id="experience-title">Experience</h2>
+        <div class="timeline">
+          <article class="job">
+            <div class="job__meta">
+              <p class="company">TDK InvenSense</p>
+              <p class="date"><time datetime="2021-07">Jul 2021</time> – Present</p>
+            </div>
+            <div>
               <h3>Senior Test Engineer</h3>
               <ul>
-                <li>Conducted IIM-4623X industrial module NPI for final test and new equipment introduction.</li>
-                <li>Test SW/HW debugging; collaborated with US HQ to achieve project objectives.</li>
-                <li>Utilized gyroscope acceleration and angular velocity signals for motor parameter fine-tuning and calibration.</li>
-                <li>Analyzed schematics, performed board-level debug/repair; coordinated with suppliers and maintained relationships.</li>
+                <li>Supported V93000 wafer-sort test cell bring-up, qualification, and deployment automation.</li>
+                <li>Handled final-test NPI and new equipment introduction for the IIM-4623X industrial module.</li>
+                <li>Debugged test software and hardware with US headquarters and suppliers, including schematic analysis and board-level repair.</li>
+                <li>Used motion sensor data to fine-tune motor parameters and support calibration.</li>
               </ul>
             </div>
           </article>
 
-          <article class="item">
-            <div class="item__meta">
-              <div class="item__when">Jul 2019 — Jul 2021</div>
-              <div class="item__where">Unimicron</div>
+          <article class="job">
+            <div class="job__meta">
+              <p class="company">Unimicron</p>
+              <p class="date"><time datetime="2019-07">Jul 2019</time> – <time datetime="2021-07">Jul 2021</time></p>
             </div>
-            <div class="item__body">
-              <h3>Engineer (IC carrier)</h3>
+            <div>
+              <h3>IC Carrier Engineer</h3>
               <ul>
-                <li>Improved cost management via worker training and process improvements.</li>
-                <li>Introduced photoresist materials in dry film to improve circuit level.</li>
-                <li>Defined production specs and machine/cost planning; improved yield via automatic feeding kits.</li>
-                <li>Performed defect analysis, rework/full inspection, and corrective action planning.</li>
+                <li>Introduced dry-film photoresist materials and automatic feeding kits to improve the manufacturing process and yield.</li>
+                <li>Defined production specifications, planned equipment and costs, trained operators, and investigated defects.</li>
               </ul>
             </div>
           </article>
 
-          <article class="item">
-            <div class="item__meta">
-              <div class="item__when">Nov 2016 — Apr 2017</div>
-              <div class="item__where">ASE Global</div>
+          <article class="job">
+            <div class="job__meta">
+              <p class="company">ASE Global</p>
+              <p class="date"><time datetime="2016-11">Nov 2016</time> – <time datetime="2017-04">Apr 2017</time></p>
             </div>
-            <div class="item__body">
+            <div>
               <h3>Test Equipment Engineer</h3>
               <ul>
-                <li>Maintenance & calibration: Hontech PnP (HT-7045/HT-9045) and SRM XD 248/206 (setup/change kit/tape reel).</li>
-                <li>Troubleshot IC handlers; participated in improvement projects (2D reader inline monitor, anti-stacking).</li>
-                <li>Worked with cross-functional teams/vendors; trained operators on FMEA, OCAP, and KM writing.</li>
+                <li>Maintained and calibrated Hontech and SRM IC handlers, and supported equipment setup and changeovers.</li>
+                <li>Helped improve inline 2D reading and anti-stacking systems, and trained operators on FMEA and OCAP documentation.</li>
               </ul>
             </div>
           </article>
@@ -161,118 +127,61 @@
       </div>
     </section>
 
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section__head">
-          <h2>Highlights</h2>
-          <p class="muted">A few representative highlights and areas of impact.</p>
-        </div>
-
-        <div class="cards">
-          <article class="card">
-            <h3>IIM-4623X NPI Final Test</h3>
-            <p>Final test NPI execution and new equipment introduction to meet project targets.</p>
-            <div class="meta"><span>Domain: Final Test / NPI</span><span class="muted">TDK InvenSense</span></div>
-          </article>
-
-          <article class="card">
-            <h3>Gyro Calibration & Fine-tuning</h3>
-            <p>Gyroscope acceleration and angular velocity driven tuning/calibration workflow.</p>
-            <div class="meta"><span>Domain: Calibration</span><span class="muted">Signal-driven</span></div>
-          </article>
-
-          <article class="card">
-            <h3>Process & Yield Improvements</h3>
-            <p>Introduced materials/process improvements and automation kits to reduce handling and improve yield.</p>
-            <div class="meta"><span>Domain: Manufacturing</span><span class="muted">Unimicron</span></div>
-          </article>
-        </div>
-
-        <p class="small muted">More details are available on LinkedIn; this page is a concise overview.</p>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="container">
-        <h2>Skills</h2>
-
-        <div class="skillgrid">
-          <div class="panel">
-            <h3>Test & Debug</h3>
-            <div class="pills">
-              <span class="pill">Semiconductor Final Test</span>
-              <span class="pill">NPI Bring-up</span>
-              <span class="pill">Equipment Introduction</span>
-              <span class="pill">Schematic Analysis</span>
-              <span class="pill">Board-level Debug/Repair</span>
-            </div>
+    <div class="container background">
+      <section id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <dl class="skill-list">
+          <div>
+            <dt>Test engineering</dt>
+            <dd>Wafer sort, final test, NPI, equipment qualification, and board-level debug</dd>
           </div>
-
-          <div class="panel">
-            <h3>Tools</h3>
-            <div class="pills">
-              <span class="pill">SmarTest8 (V93K)</span>
-              <span class="pill">C#</span>
-              <span class="pill">Data Analysis</span>
-              <span class="pill">Documentation (FMEA/OCAP/KM)</span>
-            </div>
+          <div>
+            <dt>Platforms and tools</dt>
+            <dd>Advantest V93000, SmarTest 8, C#, and test program deployment automation</dd>
           </div>
-
-          <div class="panel">
-            <h3>Collaboration</h3>
-            <div class="pills">
-              <span class="pill">Cross-site Collaboration</span>
-              <span class="pill">Supplier Management</span>
-              <span class="pill">Structured Problem Solving</span>
-            </div>
+          <div>
+            <dt>Test data</dt>
+            <dd>STDF, yield and bin analysis, site comparisons, and wafer maps</dd>
           </div>
-        </div>
-      </div>
-    </section>
+        </dl>
+      </section>
 
-    <section class="section" id="education">
-      <div class="container">
-        <h2>Education</h2>
-        <div class="cards cards--2">
-          <article class="card">
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education &amp; certification</h2>
+        <div class="education">
+          <div>
             <h3>Chung Yuan Christian University</h3>
-            <p class="small muted">Jul 2011 — Jul 2015</p>
-            <p>Related: Object-Oriented Programming (OOP) and C#.</p>
-          </article>
+            <p class="date"><time datetime="2011-07">Jul 2011</time> – <time datetime="2015-07">Jul 2015</time></p>
+          </div>
+          <div>
+            <h3>Foundational C# with Microsoft</h3>
+            <p class="date">freeCodeCamp · <time datetime="2023-11">Nov 2023</time></p>
+            <a class="text-link" href="https://freecodecamp.org/certification/fcc8651d241-b76a-4c98-aeb9-c52ad25ee919/foundational-c-sharp-with-microsoft">View credential</a>
+          </div>
+        </div>
+      </section>
+    </div>
 
-          <article class="card">
-            <h3>Certification</h3>
-            <p class="small muted">Nov 2023</p>
-            <p><strong>Foundational C# with Microsoft</strong> — freeCodeCamp</p>
-            <div class="meta">
-              <a href="https://freecodecamp.org/certification/fcc8651d241-b76a-4c98-aeb9-c52ad25ee919/foundational-c-sharp-with-microsoft" target="_blank" rel="noreferrer">Credential</a>
-              <span>Skill: C#</span>
-            </div>
-          </article>
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div>
+          <h2 id="contact-title">Contact</h2>
+          <p>Based in Taiwan. Open to on-site Senior Test Engineer opportunities.</p>
+        </div>
+        <div class="contact__links">
+          <a class="button" href="mailto:s9927220@gmail.com">Email Tim</a>
+          <a class="text-link" href="https://www.linkedin.com/in/tim-chang-56bb1992/">LinkedIn</a>
+          <a class="text-link" href="https://github.com/timChang711">GitHub</a>
+          <a class="text-link" href="https://leetcode.com/s9927220/">LeetCode</a>
         </div>
       </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="container">
-        <h2>Contact</h2>
-        <div class="contact">
-          <a class="link" href="mailto:s9927220@gmail.com">s9927220@gmail.com</a>
-          <a class="link" href="https://www.linkedin.com/in/tim-chang-56bb1992/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a class="link" href="https://github.com/timChang711" target="_blank" rel="noreferrer">GitHub</a>
-          <a class="link" href="https://leetcode.com/s9927220/" target="_blank" rel="noreferrer">LeetCode</a>
-        </div>      </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container">
-      <p>© <span id="y"></span> Tim Chang · Static page</p>
+      <p>© Tim Chang</p>
     </div>
   </footer>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
